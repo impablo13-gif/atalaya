@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.4" y2="1">
+      <stop offset="0" stop-color="#22345c"/>
+      <stop offset="1" stop-color="#0b1222"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffd27a" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#ffb340" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e6b97f"/>
+      <stop offset="1" stop-color="#c28a4f"/>
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="15" fill="url(#bg)"/>
+  <path d="M32 12 L13 43 H51 Z" fill="url(#beam)"/>
+  <path d="M8.5 55 H55.5 L47 38 H17 Z" fill="url(#wood)"/>
+  <path d="M8.5 55 H55.5 L47 38 H17 Z M32 38 V55" fill="none" stroke="#fff" stroke-opacity="0.92" stroke-width="1.6" stroke-linejoin="round"/>
+  <ellipse cx="32" cy="46.2" rx="5.2" ry="2.5" fill="none" stroke="#fff" stroke-opacity="0.92" stroke-width="1.4"/>
+  <circle cx="32" cy="12" r="5" fill="#ffb340"/>
+  <circle cx="30.4" cy="10.4" r="1.6" fill="#fff" fill-opacity="0.85"/>
+</svg>
